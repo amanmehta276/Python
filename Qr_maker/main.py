@@ -2,7 +2,7 @@ import qrcode
 
 
 
-url=input("Enter your Url:https://www.ghoshglobalservices.com/").strip()
+url=input("Enter your Url:").strip()
 ad=r"C:\Users\Sneha\OneDrive\Documents\AMAN_DEVELOPER\Python.projects\Qr_maker\ghoshslobalservices.png"
 
 qr=qrcode.QRCode()
@@ -13,4 +13,3 @@ img.save(ad)
 print("Done✅🙂")
 
 
-a=b
